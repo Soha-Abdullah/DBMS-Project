@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34221.43
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LMS project", "LMS project\LMS project.csproj", "{F9272265-9EE1-473B-A88D-14E30B1520C8}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Libaray Management System", "Libaray Management System\Libaray Management System.vdproj", "{5BA7246C-3BC0-4022-A88B-96F5E44A7F6A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F9272265-9EE1-473B-A88D-14E30B1520C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9272265-9EE1-473B-A88D-14E30B1520C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9272265-9EE1-473B-A88D-14E30B1520C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9272265-9EE1-473B-A88D-14E30B1520C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5BA7246C-3BC0-4022-A88B-96F5E44A7F6A}.Debug|Any CPU.ActiveCfg = Debug
+		{5BA7246C-3BC0-4022-A88B-96F5E44A7F6A}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EACE0CBC-0C6A-464D-82CE-475CBD8448A9}
+	EndGlobalSection
+EndGlobal
